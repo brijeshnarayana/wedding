@@ -39,7 +39,7 @@ const CONFIG = {
     {
       name: "Cocktail Party",
       date: "23rd August 2026",
-      time: "6:30 PM onwards",
+      time: "7:00 PM onwards",
       venue: "Grandion",
       address: "Frisco, Texas",
       note: "An evening of celebration, together.",
@@ -335,6 +335,17 @@ export default function App() {
                 )}
               </div>
             ))}
+          </div>
+
+          <div className="venue-rsvp reveal">
+            <a
+              className="rsvp-link"
+              href="https://srinijaandbrijeshswedding.rsvpify.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span aria-hidden="true">✦</span> RSVP Here
+            </a>
           </div>
         </div>
       </section>

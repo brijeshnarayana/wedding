@@ -169,6 +169,7 @@
   box-shadow:0 18px 40px -26px rgba(94,14,32,.4);border:1px solid rgba(212,166,60,.35);position:relative;display:inline-block;text-align:left;width:100%}
 @media(min-width:720px){.ev:nth-child(odd) .card{text-align:right}}
 .card.hl{background:linear-gradient(180deg,#fff,#fff6e6);border-color:var(--kumkum)}
+.tl .ev:last-child .card{border-color:var(--kumkum)}
 .card .en{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(19px,2.8vw,25px);color:var(--maroon)}
 .card .ed{font-family:'Marcellus',serif;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--marigold);margin-top:6px;font-weight:600}
 .card .et{font-family:'EB Garamond',serif;color:var(--kumkum);font-style:italic;font-size:14px;margin-top:2px}
@@ -188,6 +189,12 @@
 .vcard a.maplink{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--kumkum);text-decoration:none;
   font-family:'Marcellus',serif;letter-spacing:.14em;text-transform:uppercase;font-size:11px;border:1px solid rgba(181,32,46,.4);padding:9px 16px;border-radius:100px;transition:all .3s}
 .vcard a.maplink:hover{background:var(--kumkum);color:#fff}
+.venue-rsvp{text-align:center;margin-top:clamp(28px,4.5vw,44px)}
+.rsvp-link{display:inline-flex;align-items:center;gap:10px;background:var(--kumkum);color:#fff;text-decoration:none;
+  font-family:'Marcellus',serif;letter-spacing:.2em;text-transform:uppercase;font-size:13px;
+  padding:14px 32px;border-radius:100px;box-shadow:0 14px 32px -14px rgba(181,32,46,.6);transition:transform .25s}
+.rsvp-link:hover{transform:translateY(-2px)}
+.rsvp-link .ic-star{color:var(--gold-lt)}
 
 /* ================= CLOSING ================= */
 .closing{background:
